@@ -1,0 +1,6 @@
+{
+  "event": "scan.completed",
+  "project": "cloudscope_atlas",
+  "source": "local-fixture",
+  "sensitive_data": "not included"
+}
