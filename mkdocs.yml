@@ -1,0 +1,8 @@
+site_name: CloudScope Atlas
+site_description: Multi-cloud posture management and misconfiguration detection
+nav:
+  - Home: README.md
+  - Architecture: docs/architecture.md
+  - Threat model: docs/threat-model.md
+  - CLI: docs/cli-guide.md
+  - Deployment: docs/deployment.md
