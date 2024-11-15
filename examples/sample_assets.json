@@ -1,0 +1,38 @@
+[
+  {
+    "id": "demo-asset-001",
+    "type": "cloud_security",
+    "name": "Synthetic CloudScope Atlas asset",
+    "attributes": {
+      "public_access": true,
+      "encryption_enabled": false,
+      "logging_enabled": false,
+      "backup_enabled": false,
+      "exposure": "internet",
+      "mfa_enabled": false,
+      "wildcard_permissions": true,
+      "tls_min_version": 1.0999999999999999,
+      "public_snapshot": true,
+      "region_allowed": false,
+      "default_network": true
+    }
+  },
+  {
+    "id": "demo-asset-002",
+    "type": "reference",
+    "name": "Hardened reference asset",
+    "attributes": {
+      "public_access": false,
+      "encryption_enabled": true,
+      "logging_enabled": true,
+      "backup_enabled": true,
+      "exposure": "restricted",
+      "mfa_enabled": true,
+      "wildcard_permissions": false,
+      "tls_min_version": 2.2,
+      "public_snapshot": false,
+      "region_allowed": true,
+      "default_network": false
+    }
+  }
+]
