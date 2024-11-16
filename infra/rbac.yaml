@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: cloudscope-atlas
+  namespace: cloudscope-atlas
+automountServiceAccountToken: false
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: cloudscope-atlas-empty
+  namespace: cloudscope-atlas
+rules: []
