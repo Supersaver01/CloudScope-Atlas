@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: cloudscope-atlas
+  namespace: cloudscope-atlas
+spec:
+  selector:
+    app: cloudscope-atlas
+  ports:
+    - name: http
+      port: 8765
+      targetPort: 8765
